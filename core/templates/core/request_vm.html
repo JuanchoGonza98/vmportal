@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Solicitud de VM</title>
+</head>
+<body>
+    <h2>Solicitar una nueva VM</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Enviar solicitud</button>
+    </form>
+</body>
+</html>
